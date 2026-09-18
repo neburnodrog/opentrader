@@ -20,7 +20,7 @@
     "@opentrader/exchanges": "workspace:*",
     "@opentrader/logger": "workspace:*",
     "@opentrader/tools": "workspace:*",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "table": "^6.9.0"
   }
 }
