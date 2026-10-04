@@ -31,3 +31,6 @@ tsconfig.tsbuildinfo
 # moon
 .moon/cache
 .moon/docker
+
+# Playwright MCP session artifacts
+.playwright-mcp
